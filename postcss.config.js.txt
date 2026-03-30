@@ -1,0 +1,6 @@
+module.exports = {
+  plugins: {
+    '@tailwindcss/postcss': {},  // important: Tailwind’s PostCSS plugin
+    autoprefixer: {},
+  },
+}
